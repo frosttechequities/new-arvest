@@ -1,0 +1,55 @@
+{
+  "projectName": "Arvest Bank Website",
+  "lastUpdated": "2025-08-12T16:40:00+01:00",
+  "totalFiles": 1,
+  "totalSize": 109243,
+  "files": [
+    {
+      "name": "Welcome to Arvest _ Arvest Bank.html",
+      "path": "./Welcome to Arvest _ Arvest Bank.html",
+      "size": 109243,
+      "type": "html",
+      "encoding": "utf-8",
+      "lastModified": "2025-08-12T16:37:34+01:00",
+      "checksum": "sha256:placeholder",
+      "metadata": {
+        "framework": "drupal",
+        "version": "9/10",
+        "responsive": true,
+        "seoOptimized": true,
+        "accessibility": true,
+        "analytics": ["google-analytics", "google-tag-manager"],
+        "fonts": ["inter", "roboto", "roboto-mono"],
+        "colors": {
+          "primary": "#1A6AC0",
+          "secondary": "#4178B4",
+          "text": "#333333",
+          "accent": "#F10203"
+        },
+        "sections": [
+          "header",
+          "navigation",
+          "main-content",
+          "footer",
+          "spanish-language"
+        ],
+        "features": [
+          "responsive-design",
+          "seo-optimized",
+          "analytics-tracking",
+          "accessibility-compliant",
+          "multi-language"
+        ]
+      }
+    }
+  ],
+  "directories": [],
+  "summary": {
+    "htmlFiles": 1,
+    "cssFiles": 0,
+    "jsFiles": 0,
+    "imageFiles": 0,
+    "fontFiles": 0,
+    "otherFiles": 0
+  }
+}
